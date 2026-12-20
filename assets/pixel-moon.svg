@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="252" viewBox="0 0 760 252" role="img" aria-labelledby="title desc">
+  <title id="title">MOON — pixel wordmark</title>
+  <desc id="desc">A pixel-block wordmark spelling MOON in a cyan, green and pink gradient.</desc>
+  <defs>
+    <linearGradient id="pixelGrad" gradientUnits="userSpaceOnUse" x1="106.5" y1="0" x2="653.5" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#39D353"/>
+      <stop offset="1" stop-color="#FF72C4"/>
+    </linearGradient>
+    <style>
+      @keyframes twinkle { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.32; } }
+      .tw { animation: twinkle 3.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .tw { animation: none; } }
+    </style>
+  </defs>
+  <rect x="106.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="182.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-0.62s"/>
+  <rect x="277.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-3.27s"/>
+  <rect x="296.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="315.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="429.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="448.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="467.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="562.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-3.39s"/>
+  <rect x="638.5" y="61.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="106.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-2.84s"/>
+  <rect x="125.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-0.83s"/>
+  <rect x="163.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="182.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="258.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="334.5" y="80.5" width="15" height="15" rx="3.2" fill="#38BDF8" opacity="0.95" class="tw" style="animation-delay:-2.83s"/>
+  <rect x="410.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="486.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="562.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-1.24s"/>
+  <rect x="581.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="638.5" y="80.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="106.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="144.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="182.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="258.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-1.99s"/>
+  <rect x="334.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-2.75s"/>
+  <rect x="410.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="486.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="562.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="600.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="638.5" y="99.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="106.5" y="118.5" width="15" height="15" rx="3.2" fill="#38BDF8" opacity="0.95" class="tw" style="animation-delay:-0.57s"/>
+  <rect x="182.5" y="118.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="258.5" y="118.5" width="15" height="15" rx="3.2" fill="#FF72C4" opacity="0.95" class="tw" style="animation-delay:-2.11s"/>
+  <rect x="334.5" y="118.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="410.5" y="118.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="486.5" y="118.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-1.51s"/>
+  <rect x="562.5" y="118.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-3.36s"/>
+  <rect x="619.5" y="118.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="638.5" y="118.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-3.16s"/>
+  <rect x="106.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="182.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="258.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="334.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="410.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-2.13s"/>
+  <rect x="486.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-1.64s"/>
+  <rect x="562.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-2.60s"/>
+  <rect x="638.5" y="137.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="106.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="182.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="258.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-2.37s"/>
+  <rect x="334.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="410.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="486.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="562.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="638.5" y="156.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="106.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="182.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-3.30s"/>
+  <rect x="277.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="296.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="315.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="429.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="448.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="467.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.90"/>
+  <rect x="562.5" y="175.5" width="15" height="15" rx="3.2" fill="#39D353" opacity="0.95" class="tw" style="animation-delay:-2.35s"/>
+  <rect x="638.5" y="175.5" width="15" height="15" rx="3.2" fill="url(#pixelGrad)" opacity="0.98" class="tw" style="animation-delay:-2.47s"/>
+  <rect x="55.5" y="67.5" width="7" height="7" rx="2" fill="#39D353" opacity="0.55" class="tw" style="animation-delay:-0.93s"/>
+  <rect x="74.5" y="181.5" width="7" height="7" rx="2" fill="#FF72C4" opacity="0.45" class="tw" style="animation-delay:-0.80s"/>
+  <rect x="93.5" y="105.5" width="7" height="7" rx="2" fill="#38BDF8" opacity="0.35" class="tw" style="animation-delay:-1.63s"/>
+  <rect x="701.5" y="48.5" width="7" height="7" rx="2" fill="#38BDF8" opacity="0.45" class="tw" style="animation-delay:-2.23s"/>
+  <rect x="720.5" y="162.5" width="7" height="7" rx="2" fill="#39D353" opacity="0.50" class="tw" style="animation-delay:-2.17s"/>
+  <rect x="682.5" y="200.5" width="7" height="7" rx="2" fill="#FF72C4" opacity="0.40" class="tw" style="animation-delay:-1.64s"/>
+  <rect x="169.5" y="48.5" width="7" height="7" rx="2" fill="#FF72C4" opacity="0.35" class="tw" style="animation-delay:-1.11s"/>
+  <rect x="625.5" y="219.5" width="7" height="7" rx="2" fill="#38BDF8" opacity="0.40" class="tw" style="animation-delay:-2.17s"/>
+  <rect x="378.5" y="219.5" width="7" height="7" rx="2" fill="#39D353" opacity="0.25" class="tw" style="animation-delay:-2.98s"/>
+</svg>
