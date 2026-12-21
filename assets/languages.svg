@@ -22,7 +22,7 @@
   <text x="536" y="84" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular','Noto Sans Mono CJK SC',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8B949E">31.2%</text>
   <text x="28" y="103" font-family="'Inter','Segoe UI','Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#E6EDF3">Python</text>
   <rect x="140" y="94" width="330" height="7" rx="3.5" fill="#21262D"/>
-  <rect x="140" y="94" width="282.0" height="7" rx="3.5" fill="#FF72C4"/>
+  <rect x="140" y="94" width="283.1" height="7" rx="3.5" fill="#FF72C4"/>
   <text x="536" y="103" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular','Noto Sans Mono CJK SC',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8B949E">26.7%</text>
   <text x="28" y="122" font-family="'Inter','Segoe UI','Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#E6EDF3">JavaScript</text>
   <rect x="140" y="113" width="330" height="7" rx="3.5" fill="#21262D"/>
@@ -50,6 +50,6 @@
   <text x="536" y="217" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular','Noto Sans Mono CJK SC',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8B949E">2.5%</text>
   <text x="28" y="236" font-family="'Inter','Segoe UI','Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif" font-size="12.5" fill="#E6EDF3">Other</text>
   <rect x="140" y="227" width="330" height="7" rx="3.5" fill="#21262D"/>
-  <rect x="140" y="227" width="118.1" height="7" rx="3.5" fill="#8B949E"/>
+  <rect x="140" y="227" width="118.5" height="7" rx="3.5" fill="#8B949E"/>
   <text x="536" y="236" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular','Noto Sans Mono CJK SC',Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8B949E">11.2%</text>
 </svg>
